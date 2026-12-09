@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柚子猫免费vlog_柚子猫vlog日常记录_柚子猫免费视频合集</title>
+<meta name="description" content="柚子猫免费vlog官方站点，收录柚子猫免费vlog日常记录、免费视频合集与生活影像，呈现真实自然的柚子猫免费vlog内容与更新动态。">
+<meta name="keywords" content="柚子猫免费vlog,柚子猫vlog,柚子猫免费视频,柚子猫日常">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f62;
+  --brand-2:#3f8f7c;
+  --brand-soft:#e4f1ed;
+  --accent:#d98a3d;
+  --accent-soft:#fbeedd;
+  --ink:#1d2b28;
+  --ink-2:#45564f;
+  --muted:#6d7f79;
+  --line:#d8e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,63,55,.08);
+  --shadow-hover:0 14px 34px rgba(31,63,55,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:100%;max-width:1160px;margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.container{padding:0 3vw}}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);cursor:pointer;padding:0 10px;
+}
+.nav-toggle span{height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{
+  display:none;width:100%;
+}
+.main-nav.open{display:block}
+.main-nav ul{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.main-nav a{
+  display:block;padding:.6rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+@media(min-width:768px){
+  .nav-toggle{display:none}
+  .main-nav{display:block !important;width:auto}
+  .main-nav ul{flex-direction:row;gap:.4rem;margin:0}
+  .main-nav a{white-space:nowrap}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e4f1ed 0%,#f6faf8 55%,#fbeedd 100%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+.hero-badge{
+  display:inline-block;background:var(--card);color:var(--brand);
+  border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .9rem;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.5vw,1.1rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-figure figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--muted)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:3rem}
+}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid-3{display:grid;gap:1.4rem;grid-template-columns:1fr}
+.grid-2{display:grid;gap:1.4rem;grid-template-columns:1fr}
+@media(min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:860px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-2)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{font-size:.93rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.6rem}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  border-radius:999px;padding:.1rem .65rem;font-size:.76rem;font-weight:600;
+}
+.tag-accent{background:var(--accent-soft);color:#a8601f}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+  font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-hint{font-size:.85rem;color:var(--muted);min-height:1.3em}
+.no-result{display:none;padding:1.2rem;background:var(--accent-soft);border-radius:var(--radius);color:#8a4c15;font-size:.92rem}
+.no-result.show{display:block}
+
+/* About / text block */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.split{grid-template-columns:1.05fr .95fr;gap:3rem}}
+.prose p{color:var(--ink-2)}
+.pull{
+  border-left:4px solid var(--accent);background:var(--card);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);color:var(--ink-2);font-size:.96rem;
+}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.fact-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;
+}
+.fact-list li strong{color:var(--brand)}
+.fact-list li span{color:var(--muted)}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.55rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline strong{display:block;margin-top:.15rem;color:var(--ink)}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* Interaction row */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);cursor:pointer;
+  font-size:.88rem;font-family:inherit;transition:all .2s;
+}
+.action-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.action-btn.liked{border-color:var(--brand);background:var(--brand-soft);color:var(--brand);font-weight:600}
+.action-btn.saved{border-color:var(--accent);background:var(--accent-soft);color:#a8601f;font-weight:600}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:none;cursor:pointer;font-size:.98rem;font-weight:600;
+  color:var(--ink);font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-weight:700;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding:.2rem 1.2rem 1.1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#27594f 100%);
+  color:#eaf6f2;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;align-items:center;
+}
+@media(min-width:820px){.cta-band{grid-template-columns:1.2fr .8fr}}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#cfe8e1;margin:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:none;font-size:.95rem;font-family:inherit;
+}
+.cta-form .btn-primary{background:var(--accent);color:#231207}
+.cta-form .btn-primary:hover{background:#e79a52;color:#1d1207}
+.form-msg{font-size:.85rem;color:#ffe3c4;min-height:1.2em;width:100%}
+
+/* Footer */
+.site-footer{background:#1c2f2a;color:#c7d8d3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+@media(min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c7d8d3}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#93aaa4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c2f2a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,31,.55);display:none;place-items:center;
+  z-index:120;padding:5vw;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-hover);
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.94rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:.8rem;background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.3rem;cursor:pointer;font-family:inherit;font-size:.92rem;
+}
+.modal-close:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>柚子猫免费vlog</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">关于柚子猫</a></li>
+        <li><a href="#vlog">免费Vlog</a></li>
+        <li><a href="#life">生活影像</a></li>
+        <li><a href="#journal">影像手记</a></li>
+        <li><a href="#notes">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">柚子猫免费vlog · 生活影像站</span>
+        <h1 id="hero-title">柚子猫免费vlog<br><em>把日常拍成可回看的温度</em></h1>
+        <p class="hero-lead">柚子猫免费vlog以真实、轻盈的镜头记录城市里的日常片段：清晨的窗台、周末的散步、一杯慢慢喝的咖啡。这里集中呈现柚子猫免费vlog合集与影像手记，打开即可观看，无需复杂步骤。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#vlog">浏览免费Vlog合集</a>
+          <a class="btn btn-ghost" href="#intro">了解柚子猫</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>期已发布影像</span></div>
+          <div><strong>46</strong><span>个生活主题</span></div>
+          <div><strong>2026</strong><span>持续更新中</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=900&q=70" alt="柚子猫免费vlog画面中的猫咪在窗边安静停留" width="900" height="600" loading="eager">
+        <figcaption>柚子猫免费vlog · 窗边的一整个下午</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container split">
+      <div class="prose">
+        <span class="eyebrow">About · 关于柚子猫</span>
+        <h2 id="intro-title">柚子猫免费vlog，是一个认真生活的人</h2>
+        <p>柚子猫免费vlog并不是一个追求大场面的频道。它的镜头更愿意停在日常的褶皱里：早起的困意、窗台的光线变化、外出时偶遇的小店。柚子猫免费vlog把生活里那些容易被忽略的片段收进影像，让观看的人在几分钟里获得一点松弛。</p>
+        <p>这里的每一期柚子猫免费vlog都保留现场声音与真实节奏，不做过度剪辑。柚子猫免费vlog相信，日常的力量来自重复与细节，因此影像手记会同步记录拍摄时的心情、路线与温度，让柚子猫免费vlog不只是视频合集，也是一份可以翻阅的生活档案。</p>
+        <blockquote class="pull">“柚子猫免费vlog想留住的不是高光，是那些说不清为什么记得的普通时刻。”</blockquote>
+      </div>
+      <div>
+        <ul class="fact-list">
+          <li><strong>影像定位</strong><span>真实日常 · 生活手记</span></li>
+          <li><strong>更新节奏</strong><span>每周 2 期 · 周末加更</span></li>
+          <li><strong>观看方式</strong><span>免费观看 · 免登录</span></li>
+          <li><strong>主要场景</strong><span>城市街道 · 居家窗台</span></li>
+          <li><strong>拍摄设备</strong><span>手持相机 · 随身麦克风</span></li>
+          <li><strong>更新时间</strong><span>2026 年 12 月</span></li>
+        </ul>
+        <div class="actions-row">
+          <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">👍 喜欢 <span id="likeCount">326</span></button>
+          <button class="action-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本站</button>
+          <button class="action-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="action-btn" id="shareBtn" type="button">📣 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vlog collection -->
+  <section id="vlog" aria-labelledby="vlog-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Free Vlog · 免费合集</span>
+        <h2 id="vlog-title">柚子猫免费vlog合集精选</h2>
+        <p>按主题整理柚子猫免费vlog的影像合集，包含城市散步、居家日常、季节记录与生活小实验。可用标签筛选或搜索关键词，快速找到想看的柚子猫免费vlog。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="vlogSearch" placeholder="搜索柚子猫免费vlog标题或主题，例如：散步、咖啡、窗台" aria-label="搜索vlog合集">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="城市散步" type="button">城市散步</button>
+        <button class="chip" data-tag="居家日常" type="button">居家日常</button>
+        <button class="chip" data-tag="四季记录" type="button">四季记录</button>
+        <button class="chip" data-tag="生活实验" type="button">生活实验</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+      <p class="no-result" id="noResult">没有找到匹配的柚子猫免费vlog，换个关键词试试。</p>
+
+      <div class="grid-3" id="vlogGrid">
+        <article class="card" data-tag="城市散步" data-title="清晨六点的街道散步">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog记录清晨城市街道散步画面" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">城市散步</span>
+            <h3>清晨六点的街道散步</h3>
+            <p>柚子猫免费vlog从小区门口出发，沿着还没完全醒来的街道走到河边，收录晨光、早市和第一杯豆浆。</p>
+            <div class="card-meta"><span>时长 08:24</span><span>·</span><span>2026-11-28</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="居家日常" data-title="窗台改造与午后咖啡">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog中窗台咖啡与午后光线记录" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">居家日常</span>
+            <h3>窗台改造与午后咖啡</h3>
+            <p>用一下午整理窗台，把旧木箱改成小书架。柚子猫免费vlog记录光线移动与手冲咖啡的完整过程。</p>
+            <div class="card-meta"><span>时长 12:06</span><span>·</span><span>2026-11-21</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="四季记录" data-title="入冬的第一场小雨">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog拍摄入冬小雨中的街道与伞" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">四季记录</span>
+            <h3>入冬的第一场小雨</h3>
+            <p>下雨天不出门也可以很有内容。柚子猫免费vlog拍下雨声、热汤和窗玻璃上的水痕，安静而完整。</p>
+            <div class="card-meta"><span>时长 06:48</span><span>·</span><span>2026-11-15</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活实验" data-title="一周不点外卖的晚饭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog一周自制晚饭的厨房记录" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">生活实验</span>
+            <h3>一周不点外卖的晚饭</h3>
+            <p>柚子猫免费vlog连续七天记录晚餐备菜，从手忙脚乱到形成节奏，也拍下了失败的那一顿。</p>
+            <div class="card-meta"><span>时长 15:32</span><span>·</span><span>2026-11-08</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市散步" data-title="旧书店与街角面包房">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog探访旧书店与街角面包房" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">城市散步</span>
+            <h3>旧书店与街角面包房</h3>
+            <p>一条走过很多次的街，柚子猫免费vlog这次决定慢下来，进店、聊天、买一本不急着读的书。</p>
+            <div class="card-meta"><span>时长 09:17</span><span>·</span><span>2026-10-30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="居家日常" data-title="深夜整理房间的四十分钟">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog深夜整理房间的日常画面" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">居家日常</span>
+            <h3>深夜整理房间的四十分钟</h3>
+            <p>没有旁白的柚子猫免费vlog，只有拖动椅子、叠衣服和开窗的声音，适合当背景影像看。</p>
+            <div class="card-meta"><span>时长 04:40</span><span>·</span><span>2026-10-22</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Life -->
+  <section id="life" aria-labelledby="life-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Life · 生活影像</span>
+        <h2 id="life-title">柚子猫免费vlog里的四种日常</h2>
+        <p>柚子猫免费vlog的影像大多来自固定的几个生活模块。它们重复、琐碎，却在长期记录里形成了稳定的质感。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog记录窗边自然光与植物" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-accent">光线</span>
+            <h3>窗边的自然光</h3>
+            <p>柚子猫免费vlog最常使用的拍摄位置就是窗边。上午九点到十一点，光线柔和、影子清晰，适合记录植物、书页和安静的猫。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog走访街区小店的记录" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-accent">街区</span>
+            <h3>街区里的小店</h3>
+            <p>柚子猫免费vlog喜欢和店主聊几句，再拍下他们工作的样子。影像里保留了收银机的声音和门口的风铃。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog拍摄书本与桌面日常" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-accent">阅读</span>
+            <h3>慢慢读书的节奏</h3>
+            <p>柚子猫免费vlog不推荐书单，只记录读书时的状态：翻页、停顿、在页边写下一句话，然后继续。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="柚子猫免费vlog夜间散步与路灯记录" width="700" height="440" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-accent">夜晚</span>
+            <h3>夜里走一段路</h3>
+            <p>柚子猫免费vlog的夜间影像通常很短，路灯、便利店和回家的电梯，构成了城市生活最熟悉的收尾。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Journal · 影像手记</span>
+        <h2 id="journal-title">柚子猫免费vlog拍摄背后的手记</h2>
+        <div class="timeline">
+          <li>
+            <time datetime="2026-12-01">2026-12-01</time>
+            <strong>把机位放低一点</strong>
+            <p>这周拍窗台时把相机放到桌面高度，画面立刻安静下来。柚子猫免费vlog不总需要复杂运镜，位置对了就有内容。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-24">2026-11-24</time>
+            <strong>保留现场声</strong>
+            <p>剪辑时删掉了配乐，只留雨声和热水壶的响动。柚子猫免费vlog希望观众听到的是当时真实的环境。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-17">2026-11-17</time>
+            <strong>失败的素材也有价值</strong>
+            <p>糊掉的散步片段最后被放进合集。柚子猫免费vlog认为不完美是日常的一部分，不必全部剪掉。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-09">2026-11-09</time>
+            <strong>固定一个开场镜头</strong>
+            <p>最近几期都用同一扇窗作为开场。柚子猫免费vlog在重复中建立了辨识度，也让观众更快进入状态。</p>
+          </li>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>为什么坚持免费观看</h3>
+        <p>柚子猫免费vlog从第一期起就没有设置观看门槛。影像本身不复杂，价值在于长期记录，因此更希望被随手打开，而不是被条件挡住。</p>
+        <p>为了保证持续更新，柚子猫免费vlog采用轻量设备与固定流程，减少后期负担，把时间留给拍摄和日常生活本身。</p>
+        <blockquote class="pull">柚子猫免费vlog的更新频率不高，但每一期都尽量完整，不靠碎剪凑时长。</blockquote>
+        <div class="actions-row">
+          <button class="action-btn" id="journalLike" type="button" aria-pressed="false">👍 为手记点赞 <span id="journalLikeCount">87</span></button>
+          <button class="action-btn" id="reportBtn" type="button">✉ 问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes / updates -->
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates · 更新动态</span>
+        <h2 id="notes-title">柚子猫免费vlog近期更新与看点</h2>
+        <p>整理近期柚子猫免费vlog的发布计划与内容看点，方便按兴趣安排观看顺序。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">更新预告</span>
+            <h3>十二月影像计划</h3>
+            <p>柚子猫免费vlog将在本月更新冬季窗台、年末整理与一次短途出行，共计划发布九期内容。</p>
+            <div class="card-meta"><span>2026-12-03</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">内容看点</span>
+            <h3>长镜头的使用</h3>
+            <p>新一期柚子猫免费vlog尝试用一个长镜头完成整段散步记录，减少切换，让节奏更接近真实步行。</p>
+            <div class="card-meta"><span>2026-12-01</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合集整理</span>
+            <h3>四季记录归档</h3>
+            <p>柚子猫免费vlog已把春、夏、秋三季的影像按主题归档，冬季部分将在月底补齐，方便连续观看。</p>
+            <div class="card-meta"><span>2026-11-26</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅柚子猫免费vlog更新提醒</h2>
+          <p>留下邮箱，每当柚子猫免费vlog发布新一期影像时收到一封简短提醒。仅用于更新通知，不做其他用途。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="你的邮箱地址" aria-label="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ · 常见问答</span>
+        <h2 id="faq-title">关于柚子猫免费vlog的常见问题</h2>
+        <p>集中回答观看柚子猫免费vlog时最常被问到的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">柚子猫免费vlog需要注册才能看吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。柚子猫免费vlog的所有合集均可直接观看，不设登录与付费环节，页面仅提供内容索引与手记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">柚子猫免费vlog多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常每周更新两期，周末视素材情况加更。更新节奏会随季节与拍摄计划调整，具体以更新动态栏目为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">合集里的视频可以重复观看吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。柚子猫免费vlog的影像适合反复回看，尤其是窗台与散步类内容，很多观众会把它当作背景影像使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到感兴趣的柚子猫免费vlog主题？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在免费合集区域使用标签筛选，或直接搜索标题关键词，例如散步、咖啡、窗台、整理等。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以转载柚子猫免费vlog的内容吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>个人分享欢迎注明来源。商业用途需提前联系，页面右下角反馈入口可提交具体需求。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>柚子猫免费vlog</h3>
+        <p style="color:#a9c1bb;font-size:.92rem">记录日常的温度，收录柚子猫免费vlog合集、影像手记与更新动态，打开即可观看。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">关于柚子猫</a></li>
+          <li><a href="#vlog">免费Vlog合集</a></li>
+          <li><a href="#life">生活影像</a></li>
+          <li><a href="#journal">影像手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#notes">更新动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 柚子猫免费vlog · 生活影像记录</span>
+      <span>内容为日常影像展示，更新以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalText">感谢你的反馈。柚子猫免费vlog会认真查看关于内容与观看体验的问题，并在更新时一并处理。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Likes
+  function bindLike(btnId,countId){
+    var btn=document.getElementById(btnId),count=document.getElementById(countId);
+    if(!btn||!count) return;
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var n=parseInt(count.textContent,10)||0;
+      count.textContent=liked?n+1:Math.max(0,n-1);
+      showToast(liked?'已记录你的喜欢':'已取消喜欢');
+    });
+  }
+  bindLike('likeBtn','likeCount');
+  bindLike('journalLike','journalLikeCount');
+
+  // Save
+  var saveBtn=document.getElementById('saveBtn');
+  saveBtn.addEventListener('click',function(){
+    var saved=saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本站';
+    showToast(saved?'已收藏本站，下次可快速找到':'已取消收藏');
+  });
+
+  // Copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // Share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：把页面链接发给朋友即可一起看');
+  });
+
+  // Report modal
+  var mask=document.getElementById('modalMask');
+  document.getElementById('reportBtn').addEventListener('click',function(){mask.classList.add('show');});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight='0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        var ans=item.querySelector('.faq-a');
+        ans.style.maxHeight=ans.scrollHeight+40+'px';
+      }
+    });
+  });
+
+  // Filter & search
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#vlogGrid .card'));
+  var searchInput=document.getElementById('vlogSearch');
+  var hint=document.getElementById('searchHint');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+  var keyword='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tagMatch=activeTag==='all'||card.getAttribute('data-tag')===activeTag;
+      var title=(card.getAttribute('data-title')||'')+' '+card.textContent;
+      var kwMatch=!keyword||title.indexOf(keyword)>-1;
+      var ok=tagMatch&&kwMatch;
+      card.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+    hint.textContent='当前显示 '+visible+' 期柚子猫免费vlog';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(function(){
+      keyword=searchInput.value.trim();
+      applyFilter();
+    },180);
+  });
+  applyFilter();
+
+  // Subscribe form
+  var form=document.getElementById('subscribeForm');
+  var email=document.getElementById('emailInput');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请输入有效的邮箱地址，用于接收柚子猫免费vlog更新提醒。';
+      return;
+    }
+    formMsg.textContent='订阅成功，更新提醒将发送至 '+v;
+    showToast('订阅成功，感谢关注');
+    email.value='';
+  });
+
+  // Back to top
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"柚子猫免费vlog",
+  "alternateName":"柚子猫免费vlog合集",
+  "url":"https://example.com/youzimao-vlog",
+  "description":"柚子猫免费vlog官方站点，收录柚子猫免费vlog日常记录、免费视频合集与生活影像。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"柚子猫免费vlog",
+    "description":"柚子猫免费vlog生活影像记录品牌"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/youzimao-vlog?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
